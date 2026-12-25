@@ -77,4 +77,8 @@ Got a goal that made you laugh, or one that worked? [Post the lazy ask and the g
 
 If it saved you from thinking too small, leave a star so the next person can find it.
 
+## License
+
+[MIT](LICENSE)
+
 <sub>Unofficial fan-made project. Not affiliated with Anthropic, the people above, or the Dragon Ball rights holders.</sub>

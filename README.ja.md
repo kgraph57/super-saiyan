@@ -73,4 +73,8 @@ Claude Codeを開き直して、こう打ちます。
 
 笑ったゴール、うまくいったゴールを[ここに投稿](https://github.com/kgraph57/1000x/issues/new?template=my-1000x.yml)してください。
 
+## ライセンス
+
+[MIT](LICENSE)。自由に使い、直し、配れます。著作権表示とライセンス文は残してください。
+
 <sub>非公式のファンメイドです。Anthropic、上のお二人、ドラゴンボールの権利者とは関係ありません。</sub>
