@@ -3,7 +3,7 @@
 <p align="center"><strong>雑に頼む。ゴールが化ける。</strong><br>指示を書くのが苦手な人のための、Claude用スキルです。</p>
 
 <p align="center">
-  <img src="assets/demo.webp" width="440" alt="Claudeに「部屋を片付けて」と頼み、「Go Super Saiyan.」を足すと、散らかった部屋の物が浮き上がって片付く動画">
+  <img src="assets/demo.webp" width="380" alt="Claudeに「部屋を片付けて」と頼み、「Go Super Saiyan.」を足すと、散らかった部屋の物が浮き上がって片付く動画">
 </p>
 
 <p align="center"><a href="README.md">English</a> · 日本語</p>

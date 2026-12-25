@@ -3,7 +3,7 @@
 <p align="center"><strong>Lazy ask in. Huge goal out.</strong><br>A Claude skill for people who are bad at prompting.</p>
 
 <p align="center">
-  <img src="assets/demo.webp" width="440" alt="Typing 'Clean my room. Go Super Saiyan.' into Claude. Everything in a messy room floats up, and the room puts itself in order.">
+  <img src="assets/demo.webp" width="380" alt="Typing 'Clean my room. Go Super Saiyan.' into Claude. Everything in a messy room floats up, and the room puts itself in order.">
 </p>
 
 <p align="center">English · <a href="README.ja.md">日本語</a></p>
