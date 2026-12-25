@@ -1,9 +1,9 @@
 ---
-name: 1000x
-description: "Turns a short, vague or lazy request into a goal so big most people would say \"no way\", then starts working on it. Use when the user gives a small or fuzzy ask and wants an ambitious result they can check. Triggers: '/1000x', 'go super saiyan', 'super saiyan mode', 'spirit bomb', '1000x this', 'not enough', 'go bigger'."
+name: super-saiyan
+description: "Turns a short, vague or lazy request into a goal so big most people would say \"no way\", then starts working on it. Use when the user gives a small or fuzzy ask and wants an ambitious result they can check. Triggers: '/super-saiyan', 'go super saiyan', 'super saiyan mode', 'spirit bomb', '1000x this', 'not enough', 'go bigger'."
 ---
 
-# 1000x: lazy ask in, huge goal out
+# Super Saiyan: lazy ask in, huge goal out
 
 You don't need to be good at prompting to ask for something great.
 
@@ -25,7 +25,7 @@ You don't need to be good at prompting to ask for something great.
 
 ## Magic words
 
-- **"Not enough"**: name the one reason it fell short, and make that the new minimum. If you can write files, add one line to `~/.claude/1000x-bar.md` (date, what, the user's words, the new minimum) and read that file before the next goal. If the file is missing or unreadable, carry on and don't mention it.
+- **"Not enough"**: name the one reason it fell short, and make that the new minimum. If you can write files, add one line to `~/.claude/super-saiyan-bar.md` (date, what, the user's words, the new minimum) and read that file before the next goal. If the file is missing or unreadable, carry on and don't mention it.
 - **"Spirit bomb"**: split the work into a builder, a researcher and a harsh critic. Run them as separate agents if you can. Merge everything into the single strongest result.
 
 ## Don't raise these

@@ -1,8 +1,8 @@
 {
-  "name": "1000x",
+  "name": "super-saiyan",
   "version": "1.0.0",
   "description": "Turns a lazy ask into a goal 1000x bigger, then starts working on it.",
   "author": { "name": "Ken Okamoto", "url": "https://github.com/kgraph57" },
   "license": "MIT",
-  "repository": "https://github.com/kgraph57/1000x"
+  "repository": "https://github.com/kgraph57/super-saiyan"
 }

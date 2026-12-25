@@ -1,4 +1,4 @@
-<h1 align="center">1000x</h1>
+<h1 align="center">Super Saiyan</h1>
 
 <p align="center"><strong>雑に頼む。ゴールが化ける。</strong><br>指示を書くのが苦手な人のための、Claude用スキルです。</p>
 
@@ -28,6 +28,13 @@
 | cart.py の不具合を直して | 合計金額が、黙って間違うことがない |
 | 英語が上手になりたい | 3か月後、頭の中で訳さずに30分話せる |
 
+<p align="center">
+  <img src="assets/email.jpg" width="49%" alt="Help me answer email faster. New goal: you never write a reply from scratch.">
+  <img src="assets/meeting.jpg" width="49%" alt="Shorten our weekly meeting. New goal: decisions only, 15 minutes, cancelled if there is nothing to decide.">
+  <img src="assets/bug.jpg" width="49%" alt="Fix the bug in cart.py. New goal: the total is never silently wrong.">
+  <img src="assets/english.jpg" width="49%" alt="I want to get better at English. New goal: talk for 30 minutes without translating in your head.">
+</p>
+
 ゴールを見せたら、そのまま作業を始めます。[続きと、届かなかった点（英語）](EXAMPLES.md)
 
 ## 入れ方
@@ -35,14 +42,14 @@
 ターミナルで実行します。
 
 ```bash
-claude plugin marketplace add kgraph57/1000x
-claude plugin install 1000x@1000x
+claude plugin marketplace add kgraph57/super-saiyan
+claude plugin install super-saiyan@super-saiyan
 ```
 
 Claude Codeを開き直して、こう打ちます。
 
 ```text
-/1000x 部屋を片付けて
+/super-saiyan 部屋を片付けて
 ```
 
 ## 3つの合言葉
@@ -57,16 +64,11 @@ Claude Codeを開き直して、こう打ちます。
 
 プログラムは入っていません。スキルは、Claudeが必要なときに読む「指示の文章」です。このスキルは、作業の前に1つだけ手間を足します。**頼みを書き直すこと**です。
 
-```mermaid
-flowchart TD
-    A["頼み：部屋を片付けて"] --> B["本当はどうなりたい？<br>散らかった部屋で暮らすのをやめたい"]
-    B --> C["ゴールを上げる<br>今日だけ → 毎回 → 二度と起きない"]
-    C --> D["新しいゴール：<br>二度と散らからない部屋"]
-    D --> E["最初の一歩を始める"]
-    E --> F{"ゴールに近づいた？"}
-    F -- "まだ" --> E
-    F -- "届いた・行き詰まった" --> G["どこまで届いたかを正直に言う"]
-```
+1. **目的を読む。** 「片付けて」の裏には、たぶん「散らかった部屋で暮らすのに疲れた」があります。
+2. **ゴールを上げる。** 今日だけ → 毎回 → 二度と起きない。
+3. **新しいゴールを見せて、すぐ始める。** 返事は待ちません。
+4. **見比べて直す。** 結果をゴールと並べ、足りない所を直します。
+5. **どこまで届いたかを言う。** できなかったことも含めます。
 
 **ゴールが大きいと何が変わるか。** 「片付けて」と頼むと、片付けの手順が返ってきます。「二度と散らからない部屋」がゴールになると、なぜ散らかるのかまで考える必要が出てきます。同じ頼みでも、解く問題が変わります。
 
@@ -81,7 +83,7 @@ flowchart TD
 - 送信・公開・購入・契約・削除・本番への反映は、承認を取ってからにします。
 - できたふりをしません。どこまで届いたかを最後に言います。
 
-中身は[短いファイル1つ](skills/1000x/SKILL.md)です。入れる前に読めます。
+中身は[短いファイル1つ](skills/super-saiyan/SKILL.md)です。入れる前に読めます。
 
 ## もとの考え
 
@@ -92,7 +94,7 @@ flowchart TD
 
 ## あなたのゴールも見せてください
 
-笑ったゴール、うまくいったゴールを[ここに投稿](https://github.com/kgraph57/1000x/issues/new?template=my-1000x.yml)してください。
+笑ったゴール、うまくいったゴールを[ここに投稿](https://github.com/kgraph57/super-saiyan/issues/new?template=my-super-saiyan.yml)してください。
 
 ## ライセンス
 

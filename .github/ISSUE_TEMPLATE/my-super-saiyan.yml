@@ -1,6 +1,6 @@
-name: My 1000x
+name: My Super Saiyan goal
 description: Share a lazy ask and the goal Claude turned it into
-title: "My 1000x: "
+title: "My Super Saiyan goal: "
 body:
   - type: input
     id: ask
