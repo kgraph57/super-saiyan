@@ -53,6 +53,27 @@ Start a new Claude Code session and type:
 | **Not enough** | Claude names the one thing that fell short and makes it the new minimum. |
 | **Spirit bomb** | A builder, a researcher and a harsh critic work on one goal. |
 
+## How it works
+
+There is no code. A skill is a text file of instructions that Claude reads when it's needed. This one makes Claude do one extra thing before it starts: **rewrite your ask.**
+
+```mermaid
+flowchart TD
+    A["You: clean my room"] --> B["What do they really want?<br>To stop living in a mess"]
+    B --> C["Raise the goal<br>this room today → every time → never again"]
+    C --> D["New goal:<br>a room that never gets messy again"]
+    D --> E["Start the first step"]
+    E --> F{"Close to the goal?"}
+    F -- "not yet" --> E
+    F -- "yes, or stuck" --> G["Say honestly how far it got"]
+```
+
+**Why a bigger goal helps.** Ask for a clean room and you get a cleaning checklist. Ask for a room that never gets messy again and Claude has to deal with why it gets messy. Same request, different problem to solve.
+
+**Why "Super Saiyan"?** In Dragon Ball, a Super Saiyan is a fighter who transforms and becomes many times stronger. It's a short way to say "same me, far more power". The words alone are only a nickname. The sentence after them, or the installed skill, tells Claude what to do.
+
+**Prompt or skill?** The prompt works for one chat. The skill stays installed and adds "Not enough", "Spirit bomb" and the rule to stop before anything risky.
+
 ## What it won't do
 
 - Blow up a simple question. "What is the capital of France?" still gets "Paris."
