@@ -1,6 +1,6 @@
 ---
 name: super-saiyan
-description: "Only when the user says the words: '/super-saiyan', 'go super saiyan', 'super saiyan 2', 'super saiyan 3', 'spirit bomb', '1000x this', or, about something this skill fixed earlier, 'not enough' or 'it came back'. Never start it on your own. Turns a vague complaint about something that keeps going wrong into the goal behind it, finds the cause, attacks its own fix, and hands back something that works today."
+description: "Only when the user says the words: '/super-saiyan', 'go super saiyan', 'super saiyan mode', '1000x this', or, about something this skill fixed earlier, 'not enough', 'track this' or 'it came back'. Never start it on your own. Turns a vague complaint about something that keeps going wrong into the goal behind it, finds the cause, attacks its own fix, and hands back something that works today."
 ---
 
 # Super Saiyan: lazy ask in, huge goal out
@@ -13,14 +13,14 @@ The user complains in ten words. You find why it keeps happening and end it. Pow
 
 **A problem that keeps coming back, or a wish** ("our mornings are chaos", "we keep breaking production"): go on.
 
-## Pick the form
+## What did they say?
 
-| The user says | Form | What you do |
-|---|---|---|
-| Go Super Saiyan | 1 | The five moves below |
-| Super Saiyan 2, or "not enough" | 2 | Read `references/forms.md`: rival fixes compete and one wins |
-| Super Saiyan 3, or "spirit bomb" | 3 | Read `references/forms.md`: a team of agents builds, checks and attacks |
-| It came back | next one up | Read `references/comeback.md`: the last cause was wrong, so dig under it |
+| The user says | What you do |
+|---|---|
+| Go Super Saiyan | The five moves below |
+| Not enough | Read `references/second-try.md`: a different fix, not a longer one |
+| Track this | Read `references/comeback.md`: write it down |
+| It came back | Read `references/comeback.md`: the last cause was wrong, so dig under it |
 
 Then read the one playbook that fits, and only that one. It holds the usual causes and the traps for that kind of problem.
 
@@ -31,7 +31,7 @@ Then read the one playbook that fits, and only that one. It holds the usual caus
 | Inbox, reports, repeated questions, admin, customers | `references/busywork.md` |
 | Code, tests, CI, deploys, outages | `references/code.md` |
 
-## The five moves (Form 1)
+## The five moves
 
 Do moves 1 to 4 silently.
 

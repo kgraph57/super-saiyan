@@ -27,18 +27,20 @@ Our mornings are chaos. Go Super Saiyan.
 
 The first version shouted "1000x bigger" at everything. A blind judge preferred plain Claude 24 times out of 30. So we read every loss and rebuilt it, twice.
 
-| Version 2 against, on 8 problems it had never seen | It was preferred |
+| Version 2 against, on 24 problems it had never seen | It was preferred |
 |---|---|
-| Just asking | **40 of 48** |
-| "Take your time and do a really excellent job." | **35 of 48** |
+| Just asking | **110 of 144** (76%) |
+| "Take your time and do a really excellent job." | **124 of 192** (65%) |
 
 - **Use it** when something keeps going wrong: endless laundry, new customers who start badly, food you keep throwing out.
 - **Skip it** for a clear task. Just ask. On 4 small tasks it was a coin flip (13 of 24).
-- **Weak spot:** speeding up slow code. The careful prompt won all 6 of those. We added a rule for it afterwards, and it still lost 4 of 6.
+- **It doesn't win everywhere.** The careful prompt was better at speeding up slow code and at repairing a messy file import.
 - **Don't paste "make it 1000x bigger" on its own.** Without the skill, that sentence was preferred 1 time out of 48.
 - It takes about as long as the careful prompt: 27 seconds in the middle case, against 9 for just asking.
 
-Small test: 3 runs each on Claude Sonnet, each pair judged twice by Claude Opus with the order swapped. The 48s were run just before the last small edits to the coding playbook and the memory file.
+**We also tested our own big idea, and removed it.** Version 2.0 had a "Super Saiyan 3": a team of four agents on one problem. The plain skill beat it, even after two redesigns (the team was preferred 19 of 48 times), and the team took 3 to 5 times as long. So it's gone.
+
+Small test: 3 runs or more per problem on Claude Sonnet, each pair judged twice by Claude Opus with the order swapped. The judge is an AI, and small wording edits were made between rounds. The second row has more runs because one set of 8 problems was run twice.
 
 ## The problem: we ask small
 
@@ -115,21 +117,14 @@ Goals Claude really set in test runs, lightly shortened:
 
 Then it starts working. [See what it did next, and where it fell short](EXAMPLES.md).
 
-## Three forms
+## Four things to say
 
 | Say | What happens |
 |---|---|
 | **Go Super Saiyan** | Finds the cause, builds one fix, then attacks its own fix before you see it. |
-| **Super Saiyan 2** | Three rival fixes for three different causes. One wins, and you see why the others lost. |
-| **Super Saiyan 3** or **Spirit bomb** | A team: one scout, two builders who can't see each other's work, and a breaker who tries to make it fail. Takes minutes, not seconds. |
-
-And after the fight:
-
-| Say | What happens |
-|---|---|
-| **Not enough** | Names the one thing that fell short, makes it the new minimum, and goes to form 2. |
+| **Not enough** | Works out a different fix as if the first cause were wrong, and keeps whichever you'd really use. |
 | **Track this** | Writes the problem, the cause and the fix in a small file on your computer. |
-| **It came back** | The last cause was wrong. It crosses that out, digs under it and goes one form up. |
+| **It came back** | The last cause was wrong. It crosses that out and digs under it. |
 
 "Never again" can only be proven by time. That's what the last two are for.
 

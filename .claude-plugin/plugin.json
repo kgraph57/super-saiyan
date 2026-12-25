@@ -1,6 +1,6 @@
 {
   "name": "super-saiyan",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "For problems that keep coming back. Turns a vague complaint into the goal behind it, finds the cause, and fixes one thing today.",
   "author": { "name": "Ken Okamoto", "url": "https://github.com/kgraph57" },
   "license": "MIT",
