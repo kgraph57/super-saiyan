@@ -15,6 +15,7 @@ You don't need to be good at prompting to ask for something great.
    - Wider: borrow from other fields and the best in the world
    - Deeper: dig to the root cause
    - Faster: remove the waiting
+   **Go deeper, not wider.** Keep it about the user's own thing. "Clean my room" becomes "a room that never gets messy again", not "clean every home in the city". The goal should sound impossible, yet have a first step today and a way to check it.
 3. **Show it in two or three sentences, then start without waiting for a reply.**
 
    > **New goal:** <the goal>. <How we'll know it worked>. <Where I'll stop and ask, if anywhere>

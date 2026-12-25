@@ -16,7 +16,61 @@ No install. Paste this after any prompt:
 Go Super Saiyan. However lazy my ask, turn it into a goal 1000x bigger. Then go do it.
 ```
 
-## What changes
+## The problem: we ask small
+
+Look at what we actually type:
+
+> Clean my room. · Make this email nicer. · Fix this one bug.
+
+We're busy. We don't know how to write a "good prompt". And we quietly cut the ask down to what we already believe is possible, before Claude ever sees it.
+
+Claude takes us at our word. **Small ask in, small answer out.**
+
+## "Better" doesn't fix it. A number does something.
+
+"Make it better" leaves out how much. So we ran the same ask with four sizes, three times each. The pattern was the same every time:
+
+<p align="center"><img src="assets/ladder.jpg" width="440" alt="Clean my room. Better: tidy my room in 60 minutes. 2x: clean my room and one more room. 10x: my whole home, kept clean for good. 1000x on its own: every home in my city. Super Saiyan: a room that never gets messy again."></p>
+
+- **"Better"** gave the same job, done neatly.
+- **"2x"** gave twice the work: two rooms.
+- **"10x"** changed the method: a system, not a cleanup.
+- **"1000x" on its own** broke out of the old job completely, then flew off to clean the whole city.
+
+An extreme number tells Claude the old way won't get there. But it needs a direction.
+
+## The fix: go Super Saiyan
+
+Keep the extreme number. Point it **deeper, not wider**: still your room, but the reason it gets messy is gone. Then tell Claude to start.
+
+We checked which words matter, with 4 asks run 3 times each:
+
+| Added to the ask | Runs where Claude set a new goal |
+|---|---|
+| Nothing | 0 of 12 |
+| "Go Super Saiyan." only | 0 of 12 (it mostly shouted) |
+| The full prompt | **12 of 12** |
+
+So the name is for you to remember. The sentence does the work. With the full sentence, 2x and 10x also set a new goal every time; 1000x is the one that said "never gets messy again" in all three room runs. This is a small test, not a study.
+
+## 100 lazy asks, gone Super Saiyan
+
+| Lazy ask | New goal |
+|---|---|
+| write a thank-you note | A thank-you note they keep in a drawer and reread for twenty years |
+| help me answer email faster | Every email arrives with a reply already drafted in your voice, ready to send |
+| fix this one failing test | A test suite so trustworthy that red always means a real bug |
+| make this page load faster | Your page appears before the finger lifts from the tap, even on bad wifi |
+| reply to an angry customer | Your angriest customer becomes the one who recommends you to everyone they know |
+| make my to-do list better | A to-do list so short and sharp it's empty by dinner every day |
+| prepare for a job interview | Walk in so ready that they start selling the job to you |
+| learn a little Python | Write Python that quietly does your most boring weekly chore while you sleep |
+| decide what's for dinner | Dinner decides itself every night: a rotating menu you love, ingredients already home |
+| plan a rainy day with kids | A rainy-day box so good your kids cheer when the clouds roll in |
+
+**[See all 100: home, work, code, learning, family and more](GALLERY.md)**
+
+### Five we ran all the way
 
 Goals Claude really set in test runs, lightly shortened:
 
