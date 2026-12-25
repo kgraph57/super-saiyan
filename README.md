@@ -1,20 +1,44 @@
 <h1 align="center">Super Saiyan</h1>
 
-<p align="center"><strong>Lazy ask in. Huge goal out.</strong><br>A Claude skill for people who are bad at prompting.</p>
+<p align="center"><strong>Lazy ask in. Huge goal out.</strong><br>A Claude skill for problems that keep coming back.</p>
 
 <p align="center">
-  <img src="assets/demo.webp" width="380" alt="Typing 'Clean my room. Go Super Saiyan.' into Claude. Everything in a messy room floats up, and the room puts itself in order.">
+  <img src="assets/demo.webp" width="380" alt="A rubber duck in a messy bedroom, shown twice. With 'Clean my room.' one sock moves. With 'Go Super Saiyan.' added, everything flies up and the room snaps into order.">
 </p>
 
 <p align="center">English · <a href="README.ja.md">日本語</a></p>
 
-## Try it in 3 seconds
+## Install
 
-No install. Paste this after any prompt:
+In your terminal:
+
+```bash
+claude plugin marketplace add kgraph57/super-saiyan
+claude plugin install super-saiyan@super-saiyan
+```
+
+Start a new Claude Code session, complain about something, and add the words:
 
 ```text
-Go Super Saiyan. However lazy my ask, turn it into a goal 1000x bigger. Then go do it.
+Our mornings are chaos. Go Super Saiyan.
 ```
+
+## Does it help? We tested it, and the first version lost
+
+The first version shouted "1000x bigger" at everything. Asked to fix a bug or summarize a file, it did extra things nobody wanted, and a blind judge preferred plain Claude 24 times out of 30. So we rewrote it.
+
+| Current version against | It was preferred |
+|---|---|
+| Just asking, on vague problems that keep coming back | **32 of 48** |
+| "Take your time and do a really excellent job.", same problems | 16 of 48 |
+| Just asking, on small clear tasks | 13 of 24 (1 tie) |
+
+- **Use it** when something keeps going wrong and you can't say what you want: chaotic mornings, a useless standup, dinner every night.
+- **Skip it** for a clear task. Just ask.
+- A careful prompt does better. This is for the days you won't write one.
+- **Don't paste "make it 1000x bigger" on its own.** On vague problems, that sentence without the skill was preferred 1 time out of 48.
+
+Small test: 8 vague problems and 4 clear tasks, 3 runs each on Claude Sonnet, each pair judged twice by Claude Opus with the order swapped.
 
 ## The problem: we ask small
 
@@ -49,9 +73,9 @@ We checked which words matter, with 4 asks run 3 times each:
 |---|---|
 | Nothing | 0 of 12 |
 | "Go Super Saiyan." only | 0 of 12 (it mostly shouted) |
-| The full prompt | **12 of 12** |
+| "Go Super Saiyan. However lazy my ask, turn it into a goal 1000x bigger. Then go do it." | **12 of 12** |
 
-So the name is for you to remember. The sentence does the work. With the full sentence, 2x and 10x also set a new goal every time; 1000x is the one that said "never gets messy again" in all three room runs. This is a small test, not a study.
+So the name is for you to remember, and the instructions behind it do the work. But a bigger goal is not the same as a better result (see the test above). That's why the skill now also says: find the cause, fix one thing, keep it small.
 
 ## 100 lazy asks, gone Super Saiyan
 
@@ -70,7 +94,7 @@ So the name is for you to remember. The sentence does the work. With the full se
 
 **[See all 100: home, work, code, learning, family and more](GALLERY.md)**
 
-### Five we ran all the way
+### Five we ran all the way with the first version
 
 Goals Claude really set in test runs, lightly shortened:
 
@@ -91,26 +115,11 @@ Goals Claude really set in test runs, lightly shortened:
 
 Then it starts working. [See what it did next, and where it fell short](EXAMPLES.md).
 
-## Install
-
-In your terminal:
-
-```bash
-claude plugin marketplace add kgraph57/super-saiyan
-claude plugin install super-saiyan@super-saiyan
-```
-
-Start a new Claude Code session and type:
-
-```text
-/super-saiyan clean my room
-```
-
 ## Three magic words
 
 | Say | What happens |
 |---|---|
-| **Go Super Saiyan** | Your ask becomes a goal most people would call impossible. Claude shows it, then starts. |
+| **Go Super Saiyan** | A vague problem becomes a goal most people would call impossible. Claude shows it, then starts. A clear task just gets done. |
 | **Not enough** | Claude names the one thing that fell short and makes it the new minimum. |
 | **Spirit bomb** | A builder, a researcher and a harsh critic work on one goal. |
 
@@ -121,17 +130,16 @@ There is no code. A skill is a text file of instructions that Claude reads when 
 1. **Read the purpose.** "Clean my room" probably means "I'm tired of living in a mess".
 2. **Raise the goal.** This room today → every time → never again.
 3. **Show the new goal and start.** No waiting for a reply.
-4. **Compare and fix.** Claude checks the result against the goal and closes the gaps.
+4. **Fix the cause, once.** One small thing that works today, not a plan with ten parts.
 5. **Say how far it got.** Including what it couldn't do.
 
 **Why a bigger goal helps.** Ask for a clean room and you get a cleaning checklist. Ask for a room that never gets messy again and Claude has to deal with why it gets messy. Same request, different problem to solve.
 
-**Why "Super Saiyan"?** In Dragon Ball, a Super Saiyan is a fighter who transforms and becomes many times stronger. It's a short way to say "same me, far more power". The words alone are only a nickname. The sentence after them, or the installed skill, tells Claude what to do.
-
-**Prompt or skill?** The prompt works for one chat. The skill stays installed and adds "Not enough", "Spirit bomb" and the rule to stop before anything risky.
+**Why "Super Saiyan"?** In Dragon Ball, a Super Saiyan is a fighter who transforms and becomes many times stronger. It's a short way to say "same me, far more power". The words alone are only a nickname. The installed skill tells Claude what to do.
 
 ## What it won't do
 
+- Start on its own. You have to say the words.
 - Blow up a simple question. "What is the capital of France?" still gets "Paris."
 - Touch more than you asked when you say "just fix this one thing".
 - Send, publish, buy, sign, delete or deploy without your yes.

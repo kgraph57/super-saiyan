@@ -3,6 +3,6 @@
   "description": "Lazy ask in, huge goal out.",
   "owner": { "name": "Ken Okamoto" },
   "plugins": [
-    { "name": "super-saiyan", "description": "Turns a lazy ask into a goal 1000x bigger, then starts working on it.", "source": "./", "category": "productivity" }
+    { "name": "super-saiyan", "description": "For problems that keep coming back. Turns a vague complaint into the goal behind it, finds the cause, and fixes one thing today.", "source": "./", "category": "productivity" }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "super-saiyan",
-  "version": "1.0.0",
-  "description": "Turns a lazy ask into a goal 1000x bigger, then starts working on it.",
+  "version": "1.1.0",
+  "description": "For problems that keep coming back. Turns a vague complaint into the goal behind it, finds the cause, and fixes one thing today.",
   "author": { "name": "Ken Okamoto", "url": "https://github.com/kgraph57" },
   "license": "MIT",
   "repository": "https://github.com/kgraph57/super-saiyan"
