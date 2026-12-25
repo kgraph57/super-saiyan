@@ -25,20 +25,20 @@ Our mornings are chaos. Go Super Saiyan.
 
 ## Does it help? We tested it, and the first version lost
 
-The first version shouted "1000x bigger" at everything. Asked to fix a bug or summarize a file, it did extra things nobody wanted, and a blind judge preferred plain Claude 24 times out of 30. So we rewrote it.
+The first version shouted "1000x bigger" at everything. A blind judge preferred plain Claude 24 times out of 30. So we read every loss and rebuilt it, twice.
 
-| Current version against | It was preferred |
+| Version 2 against, on 8 problems it had never seen | It was preferred |
 |---|---|
-| Just asking, on vague problems that keep coming back | **32 of 48** |
-| "Take your time and do a really excellent job.", same problems | 16 of 48 |
-| Just asking, on small clear tasks | 13 of 24 (1 tie) |
+| Just asking | **40 of 48** |
+| "Take your time and do a really excellent job." | **35 of 48** |
 
-- **Use it** when something keeps going wrong and you can't say what you want: chaotic mornings, a useless standup, dinner every night.
-- **Skip it** for a clear task. Just ask.
-- A careful prompt does better. This is for the days you won't write one.
-- **Don't paste "make it 1000x bigger" on its own.** On vague problems, that sentence without the skill was preferred 1 time out of 48.
+- **Use it** when something keeps going wrong: endless laundry, new customers who start badly, food you keep throwing out.
+- **Skip it** for a clear task. Just ask. On 4 small tasks it was a coin flip (13 of 24).
+- **Weak spot:** speeding up slow code. The careful prompt won all 6 of those. We added a rule for it afterwards, and it still lost 4 of 6.
+- **Don't paste "make it 1000x bigger" on its own.** Without the skill, that sentence was preferred 1 time out of 48.
+- It takes about as long as the careful prompt: 27 seconds in the middle case, against 9 for just asking.
 
-Small test: 8 vague problems and 4 clear tasks, 3 runs each on Claude Sonnet, each pair judged twice by Claude Opus with the order swapped.
+Small test: 3 runs each on Claude Sonnet, each pair judged twice by Claude Opus with the order swapped. The 48s were run just before the last small edits to the coding playbook and the memory file.
 
 ## The problem: we ask small
 
@@ -115,23 +115,35 @@ Goals Claude really set in test runs, lightly shortened:
 
 Then it starts working. [See what it did next, and where it fell short](EXAMPLES.md).
 
-## Three magic words
+## Three forms
 
 | Say | What happens |
 |---|---|
-| **Go Super Saiyan** | A vague problem becomes a goal most people would call impossible. Claude shows it, then starts. A clear task just gets done. |
-| **Not enough** | Claude names the one thing that fell short and makes it the new minimum. |
-| **Spirit bomb** | A builder, a researcher and a harsh critic work on one goal. |
+| **Go Super Saiyan** | Finds the cause, builds one fix, then attacks its own fix before you see it. |
+| **Super Saiyan 2** | Three rival fixes for three different causes. One wins, and you see why the others lost. |
+| **Super Saiyan 3** or **Spirit bomb** | A team: one scout, two builders who can't see each other's work, and a breaker who tries to make it fail. Takes minutes, not seconds. |
+
+And after the fight:
+
+| Say | What happens |
+|---|---|
+| **Not enough** | Names the one thing that fell short, makes it the new minimum, and goes to form 2. |
+| **Track this** | Writes the problem, the cause and the fix in a small file on your computer. |
+| **It came back** | The last cause was wrong. It crosses that out, digs under it and goes one form up. |
+
+"Never again" can only be proven by time. That's what the last two are for.
 
 ## How it works
 
-There is no code. A skill is a text file of instructions that Claude reads when it's needed. This one makes Claude do one extra thing before it starts: **rewrite your ask.**
+There is no code. A skill is text that Claude reads when it's needed. Five moves:
 
-1. **Read the purpose.** "Clean my room" probably means "I'm tired of living in a mess".
-2. **Raise the goal.** This room today → every time → never again.
-3. **Show the new goal and start.** No waiting for a reply.
-4. **Fix the cause, once.** One small thing that works today, not a plan with ten parts.
-5. **Say how far it got.** Including what it couldn't do.
+1. **Scout.** List every single thing that went wrong, each with its own cause. Then find the one cause under most of them.
+2. **Raise the goal.** One step past what feels possible.
+3. **Strike once.** One fix, filled in with real names, times and amounts. No blanks for you to fill.
+4. **Attack it.** Walk through it on a real day. What if someone is ill? What does it break? Is it a holiday?
+5. **Land it.** Cut, then say honestly how close it gets.
+
+It also opens one of four playbooks: [life](skills/super-saiyan/references/life.md), [team](skills/super-saiyan/references/team.md), [busywork](skills/super-saiyan/references/busywork.md) or [code](skills/super-saiyan/references/code.md). Each holds the usual causes and the traps, mostly taken from the tests we lost.
 
 **Why a bigger goal helps.** Ask for a clean room and you get a cleaning checklist. Ask for a room that never gets messy again and Claude has to deal with why it gets messy. Same request, different problem to solve.
 
@@ -145,7 +157,7 @@ There is no code. A skill is a text file of instructions that Claude reads when 
 - Send, publish, buy, sign, delete or deploy without your yes.
 - Pretend. It ends by saying how far it really got.
 
-The whole skill is [one short file](skills/super-saiyan/SKILL.md). Read it before you install it.
+The skill is [one main file](skills/super-saiyan/SKILL.md) and [six short ones](skills/super-saiyan/references) it opens only when needed. Read them before you install.
 
 ## Where the idea comes from
 
