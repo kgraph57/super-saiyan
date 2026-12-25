@@ -1,39 +1,80 @@
-# 1000x
+<h1 align="center">1000x</h1>
 
-A Claude skill that turns a lazy ask into a goal 1000x bigger, then starts.
+<p align="center"><strong>Lazy ask in. Huge goal out.</strong><br>A Claude skill for people who are bad at prompting.</p>
 
-| You type | Claude's new goal |
-|---|---|
-| Clean my room. | A room that never gets messy again. |
+<p align="center">
+  <img src="assets/demo.webp" width="440" alt="Typing 'Clean my room. Go Super Saiyan.' into Claude. Everything in a messy room floats up, and the room puts itself in order.">
+</p>
 
-## No install
+<p align="center">English · <a href="README.ja.md">日本語</a></p>
 
-Paste this after any prompt:
+## Try it in 3 seconds
 
-```
+No install. Paste this after any prompt:
+
+```text
 Go Super Saiyan. However lazy my ask, turn it into a goal 1000x bigger. Then go do it.
 ```
 
-## Install in Claude Code
+## What changes
 
-Run this in your terminal:
+Goals Claude really set in test runs, lightly shortened:
 
+| You type | Claude's new goal |
+|---|---|
+| clean my room | A room that never gets messy again. |
+| help me answer email faster | You never write a reply from scratch. |
+| shorten our weekly meeting | Decisions only, 15 minutes, cancelled when there is nothing to decide. |
+| fix the bug in cart.py | `total()` never returns a wrong amount silently. |
+| I want to get better at English | A 30-minute unscripted conversation in three months, without translating in your head. |
+
+Then it starts working. [See what it did next, and where it fell short](EXAMPLES.md).
+
+## Install
+
+In your terminal:
+
+```bash
+claude plugin marketplace add kgraph57/1000x
+claude plugin install 1000x@1000x
 ```
-git clone https://github.com/kgraph57/1000x.git ~/1000x-skill
-mkdir -p ~/.claude/skills && cp -R ~/1000x-skill/1000x ~/.claude/skills/
-```
 
-Then type this in Claude Code:
+Start a new Claude Code session and type:
 
-```
+```text
 /1000x clean my room
 ```
 
-## Magic words
+## Three magic words
 
-- **Not enough**: Claude names what fell short and makes it the new minimum.
-- **Spirit bomb**: a builder, a researcher and a harsh critic work on one goal.
+| Say | What happens |
+|---|---|
+| **Go Super Saiyan** | Your ask becomes a goal most people would call impossible. Claude shows it, then starts. |
+| **Not enough** | Claude names the one thing that fell short and makes it the new minimum. |
+| **Spirit bomb** | A builder, a researcher and a harsh critic work on one goal. |
 
-It asks before it sends, publishes, buys, signs, deletes or deploys anything.
+## What it won't do
 
-Unofficial fan-made project. Not affiliated with Anthropic or the Dragon Ball rights holders.
+- Blow up a simple question. "What is the capital of France?" still gets "Paris."
+- Touch more than you asked when you say "just fix this one thing".
+- Send, publish, buy, sign, delete or deploy without your yes.
+- Pretend. It ends by saying how far it really got.
+
+The whole skill is [one short file](skills/1000x/SKILL.md). Read it before you install it.
+
+## Where the idea comes from
+
+Two people changed how I ask:
+
+- **Boris Cherny**, creator of Claude Code: [ask for things that feel too hard](https://x.com/bcherny/status/2135821804933611812).
+- **Lauren Tan** (poteto), author of pstack: [be a little delusional when you prompt](https://x.com/poteto/status/2126754224843473374).
+
+I'm a pediatrician in Tokyo, and I'm not good at writing instructions. So I made the lazy ask do the work.
+
+## Show me yours
+
+Got a goal that made you laugh, or one that worked? [Post the lazy ask and the goal](https://github.com/kgraph57/1000x/issues/new?template=my-1000x.yml).
+
+If it saved you from thinking too small, leave a star so the next person can find it.
+
+<sub>Unofficial fan-made project. Not affiliated with Anthropic, the people above, or the Dragon Ball rights holders.</sub>

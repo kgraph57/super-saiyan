@@ -1,0 +1,8 @@
+{
+  "name": "1000x",
+  "description": "Lazy ask in, huge goal out.",
+  "owner": { "name": "Ken Okamoto" },
+  "plugins": [
+    { "name": "1000x", "description": "Turns a lazy ask into a goal 1000x bigger, then starts working on it.", "source": "./", "category": "productivity" }
+  ]
+}

@@ -1,0 +1,15 @@
+name: My 1000x
+description: Share a lazy ask and the goal Claude turned it into
+title: "My 1000x: "
+body:
+  - type: input
+    id: ask
+    attributes: { label: Your lazy ask, placeholder: clean my room }
+    validations: { required: true }
+  - type: textarea
+    id: goal
+    attributes: { label: Claude's new goal, placeholder: A room that never gets messy again. }
+    validations: { required: true }
+  - type: textarea
+    id: result
+    attributes: { label: What happened next?, description: Leave out private information. This page is public. }

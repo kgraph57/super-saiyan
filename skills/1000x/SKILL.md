@@ -40,4 +40,4 @@ Before sending, publishing, buying, signing, deleting or deploying, show exactly
 
 ## Credit
 
-Unofficial. Inspired by Boris Cherny, creator of Claude Code, on asking for things that feel too hard (https://x.com/bcherny/status/2135821804933611812), and by poteto on slightly delusional prompts (https://x.com/poteto/status/2126754224843473374).
+Unofficial. Inspired by Boris Cherny, creator of Claude Code, on asking for things that feel too hard (https://x.com/bcherny/status/2135821804933611812), and by Lauren Tan (poteto) on slightly delusional prompts (https://x.com/poteto/status/2126754224843473374).
